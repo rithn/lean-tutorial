@@ -1,0 +1,8 @@
+name = "lean-tutorial"
+version = "0.1.0"
+defaultTargets = ["LeanTutorial"]
+
+# Episode folders get added to `roots` (Lesson, Exercise, Solution per part).
+[[lean_lib]]
+name = "LeanTutorial"
+roots = ["LeanTutorial"]
