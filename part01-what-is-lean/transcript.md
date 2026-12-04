@@ -18,7 +18,7 @@ That's changing fast. A chart went viral recently. Of the 333 open problems on i
 
 There's a site called Left to Solve, where AI agents submit proofs of open problems, and accepted proofs are checked in Lean. When I recorded this, the counter said about two thousand seven hundred open problems solved.
 
-Proofs of two Millennium Prize problems have been announced this year. And OpenAI, Google, Amazon and Anthropic have each released sets of open conjectures for AI to work on.
+Proofs of two Millennium Prize problems, Navier–Stokes and the Riemann hypothesis, were announced this year. And AI labs like Google DeepMind now publish open conjectures, written in Lean, for AI to work on.
 
 Even Lean itself is exploding. One estimate posted on X has the amount of Lean code on GitHub doubling every four weeks.
 
