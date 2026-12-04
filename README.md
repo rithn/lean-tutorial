@@ -2,7 +2,9 @@
 
 Companion repo for the **Lean Tutorial** YouTube series: a step-by-step course in Lean 4, the theorem prover and programming language.
 
-**Status:** coming soon. The first episode is in production.
+**Episodes:**
+
+- [Part 1: What is Lean?](part01-what-is-lean/): try it in the browser at [live.lean-lang.org](https://live.lean-lang.org), or clone and build below.
 
 ## How it will work
 

@@ -38,7 +38,13 @@ def find_tactic_lines(lines):
             block_indent = None
         code = stripped.split("--")[0].rstrip()
         if re.search(r"\bby$", code):
-            block_indent = indent
+            # Tactics are indented relative to the declaration, not to a
+            # continuation line ending in `by`: use the smallest indent of the
+            # contiguous non-blank lines ending here.
+            j, block_indent = i, indent
+            while j > 0 and lines[j - 1].strip():
+                j -= 1
+                block_indent = min(block_indent, len(lines[j]) - len(lines[j].lstrip()))
         elif re.search(r"(:=|=>)\s*by\s+\S", code):
             found[i] = "append"
     return found

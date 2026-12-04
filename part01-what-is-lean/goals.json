@@ -1,0 +1,16 @@
+{
+  "file": "Lesson.lean",
+  "tactics": [
+    {
+      "line": 7,
+      "tactic": "rw [eatingRule]",
+      "goal_after": "bananasEatenPerDay : Nat → Nat\neatingRule : ∀ (monkeys : Nat), bananasEatenPerDay monkeys = monkeys * bananasPerMonkey\n⊢ 5 * bananasPerMonkey = 15"
+    },
+    {
+      "line": 8,
+      "tactic": "rfl",
+      "goal_after": "no goals"
+    }
+  ],
+  "errors": []
+}

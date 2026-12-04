@@ -1,7 +1,7 @@
 # Lean Tutorial
 
-> Companion repo for the "Lean Tutorial" YouTube series: Lean 4 lessons, exercises and solutions.
+> Companion repo for the "Lean Tutorial" YouTube series: Lean 4 lessons, exercises and solutions. Each part has a transcript, a lesson file, an exercise and a solution. See CLAUDE.md for how to tutor a learner.
 
 ## Episodes
 
-No episodes are published yet.
+- [Part 1: What is Lean?](part01-what-is-lean/transcript.md): why Lean matters now, the kernel, valid versus true, Mathlib, and a first proof with `def`, a hypothesis, `rw` and `rfl`. Files: [Lesson.lean](part01-what-is-lean/Lesson.lean), [Exercise.lean](part01-what-is-lean/Exercise.lean), [Solution.lean](part01-what-is-lean/Solution.lean), [goals.json](part01-what-is-lean/goals.json) (the goal after each tactic).
