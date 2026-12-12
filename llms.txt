@@ -4,4 +4,4 @@
 
 ## Episodes
 
-- [Part 1: What is Lean?](part01-what-is-lean/transcript.md): why Lean matters now, the kernel, valid versus true, Mathlib, and a first proof with `def`, a hypothesis, `rw` and `rfl`. Files: [Lesson.lean](part01-what-is-lean/Lesson.lean), [Exercise.lean](part01-what-is-lean/Exercise.lean), [Solution.lean](part01-what-is-lean/Solution.lean), [goals.json](part01-what-is-lean/goals.json) (the goal after each tactic).
+- [Part 1: What is Lean?](part01-what-is-lean/transcript.md): why Lean matters now, the kernel, valid versus true, why learn Lean if AI writes it, and a first proof with `def`, a hypothesis, `rw` and `rfl`. Files: [Lesson.lean](part01-what-is-lean/Lesson.lean), [Exercise.lean](part01-what-is-lean/Exercise.lean), [Solution.lean](part01-what-is-lean/Solution.lean), [goals.json](part01-what-is-lean/goals.json) (the goal after each tactic).
