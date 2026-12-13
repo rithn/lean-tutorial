@@ -21,3 +21,7 @@ git clone https://github.com/rithn/lean-tutorial
 cd lean-tutorial
 lake build
 ```
+
+## License
+
+MIT. See [LICENSE](LICENSE).
